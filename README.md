@@ -2,6 +2,10 @@
 
 **Self-hosted, controlled machine access for AI clients — with optional durable [Passrail](https://github.com/TheSpyglassofOdysseus/passrail) coordination for scheduled work.**
 
+## Share your experience
+
+**[Tell us what you are building](https://github.com/TheSpyglassofOdysseus/bridger/discussions/19)** — questions, criticism, screenshots and unexpected uses are welcome. You do not need to contribute code. [Browse all discussions](https://github.com/TheSpyglassofOdysseus/bridger/discussions) or [report a bug](https://github.com/TheSpyglassofOdysseus/bridger/issues/new/choose). Please omit credentials, private data and sensitive infrastructure details.
+
 ## New here? Build your own personal AI server
 
 If you want the shortest path, start with [`docs/EASY-SETUP.md`](docs/EASY-SETUP.md): existing ARM64 Linux server → one installer → Tailscale approval → OpenAI tunnel wizard (for ChatGPT) → plugin/app connection → start building. If you want to understand every layer, use [`START_HERE.md`](START_HERE.md). The repository also includes a self-contained static landing page in [`site/index.html`](site/index.html).

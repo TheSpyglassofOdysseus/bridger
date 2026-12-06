@@ -3,3 +3,6 @@ contact_links:
   - name: Security issue
     url: https://github.com/TheSpyglassofOdysseus/bridger/security
     about: Do not disclose vulnerabilities or credentials in a public issue.
+  - name: Share your experience or ask a question
+    url: https://github.com/TheSpyglassofOdysseus/bridger/discussions/19
+    about: Tell us how you use this project, ask questions, or suggest improvements.
