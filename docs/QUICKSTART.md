@@ -74,3 +74,7 @@ If you enable it, review [ARCHITECTURE.md](ARCHITECTURE.md) and [THREAT-MODEL.md
 A Tailscale-only deployment is complete. If you intentionally publish a web/API edge, use [beginner/07-cloudflare-domain-dns.md](beginner/07-cloudflare-domain-dns.md) and [beginner/08-public-web.md](beginner/08-public-web.md).
 
 Do not expose the raw MCP listener, databases, SSH, or administrative dashboards merely for convenience.
+
+## Share your experience
+
+Did the first harmless test succeed? What would make the quick start easier? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/bridger/discussions/19). Please omit credentials, private data and sensitive infrastructure details.

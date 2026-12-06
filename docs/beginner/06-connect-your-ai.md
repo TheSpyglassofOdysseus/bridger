@@ -102,3 +102,7 @@ The handoff intentionally excludes credentials.
 - you know how to revoke/rotate the remote credential.
 
 A domain and [Passrail](https://github.com/TheSpyglassofOdysseus/passrail) remain optional.
+
+## Share your experience
+
+Which AI client did you connect, and what was difficult about the process? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/bridger/discussions/19). Please omit credentials, private data and sensitive infrastructure details.

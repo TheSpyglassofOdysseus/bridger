@@ -57,3 +57,7 @@ Examples:
 - data-analysis service.
 
 For each new service, decide **private or public** before deciding how to expose it.
+
+## Share your experience
+
+What was the first project you built? What would you do differently? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/bridger/discussions/19). Please omit credentials, private data and sensitive infrastructure details.
