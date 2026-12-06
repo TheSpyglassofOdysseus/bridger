@@ -118,3 +118,7 @@ You should be able to answer all of these:
 - What would happen if GitHub, Cloudflare, Tailscale, or your AI provider were temporarily unavailable?
 
 If you cannot answer one of those yet, treat it as unfinished setup rather than a mystery to ignore.
+
+## Share your experience
+
+Did you get your own AI server running? Which step was unclear or difficult? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/bridger/discussions/19). Please omit credentials, private data and sensitive infrastructure details.

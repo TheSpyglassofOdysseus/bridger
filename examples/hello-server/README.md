@@ -36,3 +36,7 @@ Once the behavior is understood, ask your AI to create a dedicated systemd servi
 - documented stop/disable/rollback commands.
 
 The purpose is to learn the service lifecycle before building something important.
+
+## Share your experience
+
+Did this example help you understand the service lifecycle? What did you build next? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/bridger/discussions/19). Please omit credentials, private data and sensitive infrastructure details.

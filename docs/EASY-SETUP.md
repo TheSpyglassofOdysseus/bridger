@@ -226,3 +226,7 @@ sudo /opt/bridger/scripts/quick-uninstall.sh
 A destructive purge requires both `--purge` and typing `PURGE`.
 
 Tailscale is never removed automatically because you may use it for other services.
+
+## Share your experience
+
+Did your installation and first connection work? Where did you get stuck? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/bridger/discussions/19). Please omit credentials, private data and sensitive infrastructure details.
